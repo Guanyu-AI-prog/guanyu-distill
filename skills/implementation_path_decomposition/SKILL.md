@@ -69,4 +69,4 @@ description: Use when facing an exaggerated claim, a project opportunity, a cour
 - 所有数字标口径：流水/纯利、峰值/日常、累计/增量、尝试/对象。口径不清的数字不引用。
 - 查不到就写查不到，推测标推测。编一个数就是违背这套方法本身。
 
-正例、反例见 `examples.md`，验收题见 `eval.md`。
+正例、反例见 `examples.md`，验收题见 `../../eval/README.md`。对应课程：`../../lessons/01-实现路径拆解.md`。

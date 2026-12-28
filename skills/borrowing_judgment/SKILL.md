@@ -5,6 +5,10 @@ description: Use when evaluating an open-source project, a trending tool, a skil
 
 # 拿来主义
 
+**什么时候用**：看到开源项目、热帖工具、别人的打法想拿来用时，先核卡点和改造成本再装。
+
+**安装**：把本文件夹复制到你的 agent 的 skills 目录；没有 skills 目录就把本文件全文贴进对话或系统指令。单独装这一个也能用，不用先读对应的课。
+
 ## 核心判断
 
 开源项目只证明有人做过类似的事，不证明能解决你的事。拿来不创造价值，调到能用才创造价值。好 skill 是调出来的，不是下载出来的。

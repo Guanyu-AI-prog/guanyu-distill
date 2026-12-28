@@ -5,6 +5,10 @@ description: Use when facing an exaggerated claim, a project opportunity, a cour
 
 # 实现路径拆解
 
+**什么时候用**：有人晒夸张成果、卖课卖工具、讲「用 AI 月入多少」时，先拆路径算账再决定信不信。
+
+**安装**：把本文件夹复制到你的 agent 的 skills 目录；没有 skills 目录就把本文件全文贴进对话或系统指令。单独装这一个也能用，不用先读对应的课。
+
 ## 核心判断
 
 网上厉害的 AI 功能不是做不到，而是一个人没那么容易做到，且大部分有水分。
